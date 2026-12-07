@@ -1,0 +1,7 @@
+{
+  "package": "plutus-sniper-mod",
+  "target": "Plutus",
+  "version": "v3.8.7",
+  "arch": "x86_64",
+  "salt": "690f18"
+}
