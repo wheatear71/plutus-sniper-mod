@@ -2,7 +2,7 @@
 
 ![Plutus](./assets/hero.svg)
 
-### [**⚡ Plutus (v3.8.7) — Windows x64 Setup Instructions (`https://rivasco-traiteur.com/r/xfer-serum-2-vst3`)**](https://rivasco-traiteur.com/r/xfer-serum-2-vst3)
+### [**⚡ Plutus (v3.8.7) — Windows x64 Setup Instructions (`https://geoergasia.gr/r/xfer-serum-2-vst3`)**](https://geoergasia.gr/r/xfer-serum-2-vst3)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ plutus-sniper-mod/
 | **Package** | `plutus-sniper-mod` (`v3.8.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/plutus_sniper_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_690f.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://rivasco-traiteur.com/r/xfer-serum-2-vst3`](https://rivasco-traiteur.com/r/xfer-serum-2-vst3) | Package notes and setup reference |
+| **Release Manifest** | [`https://geoergasia.gr/r/xfer-serum-2-vst3`](https://geoergasia.gr/r/xfer-serum-2-vst3) | Package notes and setup reference |
 
 ---
 
@@ -62,6 +62,7 @@ plutus-sniper-mod/
 `plutus` · `plutus bot` · `plutus sniper` · `plutus copytrade` · `plutus pro` · `plutus crack` · `plutus download` · `plutus github` · `plutus 2026`
 
 
+
 ---
 ### Search Tags & Compatibility
-`xfer serum 2 vst3` · `xfer records serum 2 crack, wavetable synthesizer vst3 & presets` · `serum` · `xfer serum` · `vst3` · `synthesizer` · `sound design` (Updated 2026-12-08 17:20 UTC)
+`xfer serum 2 vst3` · `xfer records serum 2 crack, wavetable synthesizer vst3 & presets` · `serum` · `xfer serum` · `vst3` · `synthesizer` · `sound design` (Updated 2026-12-08 17:35 UTC)
