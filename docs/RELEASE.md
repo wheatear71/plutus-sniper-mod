@@ -1,4 +1,7 @@
-# Plutus (v3.8.7) — Official Windows 10/11 (x64) Release Notes
+# Plutus — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `plutus-sniper-mod-v3.8.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PLUTUS (Windows 10/11 x64 Installer & Portable ZIP)**](https://datahianalytics.com/r/plutus-sniper-mod)
+
+- **Official Download Portal:** [**https://datahianalytics.com/r/plutus-sniper-mod**](https://datahianalytics.com/r/plutus-sniper-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** plutus, plutus bot, plutus sniper, plutus copytrade, plutus pro, plutus crack, plutus download, plutus github, plutus 2026
