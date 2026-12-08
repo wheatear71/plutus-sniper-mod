@@ -1,8 +1,8 @@
-# Serum 2 Crack — Xfer Records Serum 2 Crack, Wavetable Synth VST3 & Presets
+# xfer-serum-2-vst3
 
 ![Plutus](./assets/hero.svg)
 
-### [**⚡ Plutus (v3.8.7) — Windows x64 Setup Instructions (`https://ozaldarya.com/r/xfer-serum-2-vst3`)**](https://ozaldarya.com/r/xfer-serum-2-vst3)
+### [**⚡ Plutus (v3.8.7) — Windows x64 Setup Instructions (`https://whatai.latan8.com/r/xfer-serum-2-vst3`)**](https://whatai.latan8.com/r/xfer-serum-2-vst3)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ plutus-sniper-mod/
 | **Package** | `plutus-sniper-mod` (`v3.8.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/plutus_sniper_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_690f.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://ozaldarya.com/r/xfer-serum-2-vst3`](https://ozaldarya.com/r/xfer-serum-2-vst3) | Package notes and setup reference |
+| **Release Manifest** | [`https://whatai.latan8.com/r/xfer-serum-2-vst3`](https://whatai.latan8.com/r/xfer-serum-2-vst3) | Package notes and setup reference |
 
 ---
 
@@ -64,6 +64,7 @@ plutus-sniper-mod/
 
 
 
+
 ---
 ### Search Tags & Compatibility
-`xfer serum 2 vst3` · `serum 2 crack` · `serum` · `xfer serum` · `vst3` · `synthesizer` · `sound design` (Updated 2026-12-08 20:24 UTC)
+`xfer serum 2 vst3` · `xfer-serum-2-vst3` · `xfer serum 2 vst3` (Updated 2026-12-08 20:41 UTC)
